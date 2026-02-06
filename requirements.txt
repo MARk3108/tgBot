@@ -1,6 +1,5 @@
-pandas
-numpy
-streamlit
-plotly
-requests
-aiohttp
+aiogram==3.3.0
+SQLAlchemy==2.0.25
+asyncpg==0.29.0
+requests==2.31.0
+python-dotenv==1.0.0
