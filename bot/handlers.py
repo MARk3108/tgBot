@@ -74,7 +74,8 @@ async def profile_fsm_handler(message: Message, state: FSMContext):
         message.text,
         state
     )
-    profile_input(message.from_user.id, str(state.state), message.text)
+    current_state = await state.get_state()
+    profile_input(message.from_user.id, str(current_state), message.text)
     await message.answer(reply)
 
 @router.message(Command("log_water"))
